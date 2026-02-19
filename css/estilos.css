@@ -1,0 +1,134 @@
+/* ============================================================
+   LOGIN CONECTA SERVICIO - DISEÑO MODERNO
+============================================================ */
+
+/* Estilo general */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Contenedor principal */
+.login-wrapper {
+    display: flex;
+    height: 100vh;
+}
+
+/* ============================================================
+   LADO IZQUIERDO (Imagen + texto)
+============================================================ */
+.login-left {
+    flex: 1;
+
+    /* Imagen de trabajos */
+    background: url("https://images.unsplash.com/photo-1581578731548-c64695cc6952")
+        center/cover no-repeat;
+
+    /* Texto blanco */
+    color: white;
+
+    /* Centrado */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 60px;
+    position: relative;
+}
+
+/* Capa oscura para mejorar lectura */
+.login-left::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+/* Texto encima de la capa */
+.login-left h1,
+.login-left p {
+    position: relative;
+    z-index: 2;
+}
+
+/* Título grande */
+.login-left h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+/* Descripción */
+.login-left p {
+    font-size: 18px;
+    max-width: 400px;
+}
+
+/* ============================================================
+   LADO DERECHO (Formulario)
+============================================================ */
+.login-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caja blanca del login */
+.login-box {
+    width: 360px;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Inputs */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #f2f5f9;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+/* Iconos */
+.input-group i {
+    color: #007bff;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* Campos */
+.input-group input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hover */
+button:hover {
+    background: #0056b3;
+}
+
+/* Mensaje */
+#mensaje {
+    margin-top: 15px;
+    font-size: 14px;
+    color: green;
+}

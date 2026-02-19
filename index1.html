@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Título que aparece en la pestaña -->
+    <title>Login | Conecta Servicio</title>
+
+    <!-- Conexión con el archivo CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Iconos bonitos -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===============================
+         CONTENEDOR PRINCIPAL DEL LOGIN
+    ================================ -->
+    <div class="login-wrapper">
+
+        <!-- ===== LADO IZQUIERDO (Imagen) ===== -->
+        <div class="login-left">
+
+            <!-- Nombre del sistema -->
+            <h1>Conecta Servicio</h1>
+
+            <!-- Descripción del proyecto -->
+            <p>
+                Plataforma que conecta trabajadores locales
+                con personas que necesitan servicios rápidos.
+            </p>
+        </div>
+
+        <!-- ===== LADO DERECHO (Formulario) ===== -->
+        <div class="login-right">
+
+            <!-- Caja central del login -->
+            <div class="login-box">
+
+                <!-- Título -->
+                <h2>Bienvenido 👋</h2>
+                <p>Inicia sesión para continuar</p>
+
+                <!-- Formulario de login -->
+                <form id="loginForm">
+
+                    <!-- Campo correo -->
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email"
+                               id="correo"
+                               placeholder="Correo electrónico"
+                               required>
+                    </div>
+
+                    <!-- Campo contraseña -->
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password"
+                               id="password"
+                               placeholder="Contraseña"
+                               required>
+                    </div>
+
+                    <!-- Botón -->
+                    <button type="submit">Ingresar</button>
+
+                    <!-- Mensaje de respuesta -->
+                    <p id="mensaje"></p>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Conexión con JavaScript -->
+    <script src="js/1.js"></script>
+
+</body>
+</html>
